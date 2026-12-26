@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" width="64" height="64" alt="Bold for Home Assistant logo">
+
 # home_assistant_bold
 
 ## Installation
